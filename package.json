@@ -1,0 +1,18 @@
+{
+  "name": "masking-decision-service",
+  "version": "0.1.0",
+  "private": true,
+  "description": "纯音测听掩蔽判定服务：根据两耳气导/骨导初测值，判定掩蔽频率、初始掩蔽噪声级、平台法阶梯流程与掩蔽困境（待定）",
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --test test/*.test.ts",
+    "demo": "node src/cli.ts examples/session-sample.json --format text",
+    "report": "node src/cli.ts examples/session-sample.json --format json",
+    "serve": "node src/server.ts"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.7",
+    "typescript": "^5.9.0"
+  }
+}

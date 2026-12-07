@@ -1,0 +1,51 @@
+{
+  "sessionId": "demo-tdh-001",
+  "patientId": "P-DEMO-001",
+  "transducer": "supraAural",
+  "thresholds": {
+    "air": {
+      "right": { "250": 60, "1000": 65, "2000": 40, "4000": 45 },
+      "left": { "250": 60, "1000": 20, "4000": 10 }
+    },
+    "bone": {
+      "right": { "250": 10, "1000": 15, "4000": 30 },
+      "left": { "250": 10, "1000": 15, "4000": 10 }
+    }
+  },
+  "ramps": [
+    {
+      "mode": "air",
+      "testEar": "right",
+      "frequencyHz": 1000,
+      "observations": [
+        { "maskerDb": 30, "thresholdDb": 65 },
+        { "maskerDb": 35, "thresholdDb": 65 },
+        { "maskerDb": 40, "thresholdDb": 65 },
+        { "maskerDb": 45, "thresholdDb": 65 }
+      ]
+    },
+    {
+      "mode": "bone",
+      "testEar": "right",
+      "frequencyHz": 4000,
+      "observations": [
+        { "maskerDb": 20, "thresholdDb": 30 },
+        { "maskerDb": 25, "thresholdDb": 30 },
+        { "maskerDb": 30, "thresholdDb": 30 },
+        { "maskerDb": 35, "thresholdDb": 30 }
+      ]
+    },
+    {
+      "mode": "bone",
+      "testEar": "right",
+      "frequencyHz": 250,
+      "observations": [
+        { "maskerDb": 70, "thresholdDb": 20 },
+        { "maskerDb": 75, "thresholdDb": 30 },
+        { "maskerDb": 80, "thresholdDb": 40 },
+        { "maskerDb": 85, "thresholdDb": 50 },
+        { "maskerDb": 90, "thresholdDb": 60 }
+      ]
+    }
+  ]
+}

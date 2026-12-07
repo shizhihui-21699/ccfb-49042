@@ -1,0 +1,38 @@
+{
+  "sessionId": "demo-insert-002",
+  "patientId": "P-DEMO-002",
+  "transducer": "insert",
+  "maskerTransducer": "insert",
+  "thresholds": {
+    "air": {
+      "right": { "500": 60, "1000": 65 },
+      "left": { "500": 60, "1000": 20 }
+    },
+    "bone": {
+      "right": { "500": 10, "1000": 15 },
+      "left": { "500": 10, "1000": 15 }
+    }
+  },
+  "ramps": [
+    {
+      "mode": "bone",
+      "testEar": "right",
+      "frequencyHz": 500,
+      "observations": [
+        { "maskerDb": 70, "thresholdDb": 10 },
+        { "maskerDb": 75, "thresholdDb": 10 },
+        { "maskerDb": 80, "thresholdDb": 10 }
+      ]
+    },
+    {
+      "mode": "bone",
+      "testEar": "left",
+      "frequencyHz": 500,
+      "observations": [
+        { "maskerDb": 70, "thresholdDb": 10 },
+        { "maskerDb": 75, "thresholdDb": 10 },
+        { "maskerDb": 80, "thresholdDb": 10 }
+      ]
+    }
+  ]
+}

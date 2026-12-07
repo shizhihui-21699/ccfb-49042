@@ -1,0 +1,27 @@
+{
+  "sessionId": "demo-incomplete-003",
+  "patientId": "P-DEMO-003",
+  "transducer": "supraAural",
+  "thresholds": {
+    "air": {
+      "right": { "1000": 70 },
+      "left": { "1000": 15 }
+    },
+    "bone": {
+      "right": { "1000": 70 },
+      "left": { "1000": 15 }
+    }
+  },
+  "ramps": [
+    {
+      "mode": "air",
+      "testEar": "right",
+      "frequencyHz": 1000,
+      "observations": [
+        { "maskerDb": 25, "thresholdDb": 55 },
+        { "maskerDb": 30, "thresholdDb": 60 },
+        { "maskerDb": 35, "thresholdDb": 65 }
+      ]
+    }
+  ]
+}
